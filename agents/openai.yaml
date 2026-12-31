@@ -1,0 +1,5 @@
+interface:
+  display_name: "Excalidraw Diagram"
+  short_description: "Draw a workflow, architecture or concept as an Excalidraw file."
+policy:
+  allow_implicit_invocation: false

@@ -69,6 +69,7 @@ Edit `references/color-palette.md` to match your brand. Everything else in the s
 excalidraw-diagram/
   SKILL.md                          # Design methodology + workflow
   .github/workflows/render.yml      # CI: runs the render regression suite
+  agents/openai.yaml                # Codex settings: starts only as $excalidraw-diagram
   references/
     color-palette.md                # Brand colors (edit this to customize)
     element-templates.md            # JSON templates for each element type

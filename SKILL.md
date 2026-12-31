@@ -456,7 +456,7 @@ You cannot judge a diagram from JSON alone. After generating or editing the Exca
 ### How to Render
 
 ```bash
-cd "${CLAUDE_SKILL_DIR}/references" && uv run python render_excalidraw.py <absolute-path-to-file.excalidraw> -o "${TMPDIR:-/tmp}/excalidraw-preview-<diagram-name>.png"
+cd "<folder of this SKILL.md>/references" && uv run python render_excalidraw.py <absolute-path-to-file.excalidraw> -o "${TMPDIR:-/tmp}/excalidraw-preview-<diagram-name>.png"
 ```
 
 Then use the **Read tool** on that temp PNG to actually view it.
@@ -520,7 +520,7 @@ Then delete the temp preview PNG.
 ### First-Time Setup
 If the render script hasn't been set up yet:
 ```bash
-cd "${CLAUDE_SKILL_DIR}/references"
+cd "<folder of this SKILL.md>/references"
 uv sync
 uv run playwright install chromium
 uv run python render_excalidraw.py --check   # verify the pipeline (offline, vendored)
