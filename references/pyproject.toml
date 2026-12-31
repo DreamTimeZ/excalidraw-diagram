@@ -5,7 +5,7 @@ requires-python = ">=3.11"
 # Pinned exactly: the bundled Chromium revision (and thus font rasterization) is tied to
 # the Playwright version, so an exact pin keeps rendered output reproducible.
 dependencies = [
-    "playwright==1.60.0",
+    "playwright==1.66.1",
 ]
 
 [dependency-groups]
