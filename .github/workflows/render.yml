@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Not ubuntu-latest: the pinned Playwright fails on an Ubuntu release newer than itself.
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
     defaults:
       run:
